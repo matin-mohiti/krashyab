@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0813"><title>کراشیاب اردکان و میبد</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--bg:#0b0813;--card:#171222;--line:#392846;--pink:#ff68bd;--violet:#ad8cff;--muted:#b9adc7;--white:#fff8ff}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 85% 0%,#3b1850 0,transparent 35%),radial-gradient(ellipse at 0 55%,#20143b 0,transparent 34%),var(--bg);color:var(--white);font-family:Vazirmatn,Tahoma,sans-serif}
+main{width:min(920px,100%);margin:auto;padding:22px 16px 55px}.nav{display:flex;justify-content:space-between;align-items:center;gap:12px}.logo{font-weight:800}.logo b{color:var(--pink)}.status{font-size:11px;color:#e5d6f5;border:1px solid #634779;padding:5px 10px;border-radius:30px}
+.hero{text-align:center;padding:45px 8px 26px}.heart{font-size:35px;filter:drop-shadow(0 0 14px #ff68bd)}h1{font-size:clamp(28px,6vw,44px);margin:7px 0;background:linear-gradient(90deg,#ff80c8,#c5a6ff);color:transparent;background-clip:text}.lead{color:var(--muted);line-height:2;font-size:14px;max-width:570px;margin:auto}
+.notice{max-width:700px;margin:17px auto 0;padding:12px 14px;border:1px solid #68415f;background:#211526;border-radius:14px;color:#f5d6eb;font-size:12px;line-height:1.9}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}.card{background:linear-gradient(145deg,#1d172b,#12101c);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 12px 35px #0005}.card .ico{font-size:25px}.card h2{font-size:17px;margin:8px 0}.card p{font-size:13px;color:var(--muted);line-height:1.9;margin:0 0 15px}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:11px 15px;cursor:pointer;background:linear-gradient(100deg,var(--pink),#b69aff);color:#1b1022}button.alt{background:#292039;border:1px solid #56436c;color:#f4eaff}.panel{margin-top:16px}.hidden{display:none!important}.head{display:flex;justify-content:space-between;align-items:center;gap:10px}.head h2{font-size:19px}.field{margin:12px 0}label{font-size:13px;color:#e7dced}input,textarea{width:100%;margin-top:6px;padding:12px;border-radius:12px;border:1px solid #493655;background:#0d0a15;color:white;font:inherit}textarea{min-height:100px}.hint{font-size:12px;color:var(--muted);line-height:1.9}.warn{border:1px solid #684b35;background:#211a16;color:#f6dfc7;padding:12px;border-radius:12px;font-size:12px;line-height:1.9}.actions{display:flex;gap:9px;flex-wrap:wrap}.foot{text-align:center;color:#8f829e;font-size:11px;margin-top:30px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.hero{padding-top:30px}.nav{align-items:flex-start;flex-direction:column}}
+</style></head>
+<body><main>
+<header class="nav"><div class="logo">💌 <b>کراشیاب</b> اردکان و میبد</div><div class="status">KrashYab · نسخه اولیه</div></header>
+<section class="hero"><div class="heart">✦</div><h1>حرف دلت رو بگو...</h1><p class="lead">یک فضای دوستانه برای پیام‌ها، اعتراف‌ها و پاسخ‌های محترمانه؛ با لینک اختصاصی برای هر ادمین.</p>
+<div class="notice">شفافیت و امنیت مهمه: پیام و آیدی روبیکایی که فرستنده خودش وارد می‌کنه برای مالک سایت قابل مشاهده است. این سرویس ناشناسِ کامل نیست. لطفاً اطلاعات شخصی دیگران را در پیام‌ها منتشر نکنید.</div></section>
+<section class="grid">
+<article class="card"><div class="ico">💌</div><h2>ارسال پیام</h2><p>با لینک اختصاصی وارد شو و پیام خودت را همراه آیدی روبیکا ارسال کن.</p><button onclick="openPanel('send')">ارسال پیام</button></article>
+<article class="card"><div class="ico">✨</div><h2>ساخت ناشناس ادمین</h2><p>برای دریافت لینک اختصاصی، حساب ادمین بساز.</p><button onclick="openPanel('register')">ساخت حساب</button></article>
+<article class="card"><div class="ico">📨</div><h2>دیدن پیام‌ها</h2><p>ادمین‌ها با حساب خودشان وارد می‌شوند و فقط پیام‌های لینک خودشان را می‌بینند.</p><button class="alt" onclick="openPanel('login')">ورود ادمین</button></article>
+<article class="card"><div class="ico">👑</div><h2>پنل مالک</h2><p>بخش مخصوص مالک برای مدیریت سامانه و بررسی گزارش‌های تخلف.</p><button class="alt" onclick="openPanel('owner')">ورود مالک</button></article>
+</section>
+<section id="send" class="card panel hidden"><div class="head"><h2>💌 ارسال پیام</h2><button class="alt" onclick="home()">بازگشت</button></div><div class="warn">این فرم تا زمان اتصال به سرور فعال نیست و هیچ پیامی را ذخیره یا ارسال نمی‌کند.</div><div class="field"><label>کد لینک مقصد</label><input placeholder="کد داخل لینک اختصاصی"></div><div class="field"><label>آیدی روبیکا (الزامی)</label><input placeholder="@RubikaID"></div><div class="field"><label>متن پیام</label><textarea placeholder="پیامت رو محترمانه بنویس..."></textarea></div><p class="hint">با ارسال نهایی، فرستنده باید بداند که متن و آیدی واردشده برای مالک قابل مشاهده و برای رسیدگی به گزارش‌ها نگهداری می‌شود.</p></section>
+<section id="register" class="card panel hidden"><div class="head"><h2>✨ ساخت حساب ادمین</h2><button class="alt" onclick="home()">بازگشت</button></div><div class="warn">ثبت‌نام تا اتصال پایگاه داده امن غیرفعال است. این صفحه عمداً رمز عبور را داخل فایل سایت ذخیره نمی‌کند.</div><p class="hint">در نسخه آنلاین، رمزها با روش امن روی سرور محافظت می‌شوند و هر ادمین فقط به پیام‌های لینک خودش دسترسی خواهد داشت.</p></section>
+<section id="login" class="card panel hidden"><div class="head"><h2>🔐 ورود ادمین</h2><button class="alt" onclick="home()">بازگشت</button></div><div class="warn">ورود پس از راه‌اندازی احراز هویت امن فعال می‌شود. رمز واقعی خودت را در این نسخه آزمایشی وارد نکن.</div></section>
+<section id="owner" class="card panel hidden"><div class="head"><h2>👑 پنل مالک</h2><button class="alt" onclick="home()">بازگشت</button></div><div class="warn">پنل مالک باید فقط با حساب مالکِ از پیش تعیین‌شده، احراز هویت دومرحله‌ای و کنترل دسترسی سمت سرور فعال شود.</div><p class="hint">آیدی‌های فرستندگان فقط با اطلاع روشن آن‌ها جمع‌آوری می‌شود و فقط مالک مجاز می‌تواند به آن‌ها دسترسی داشته باشد.</p></section>
+<footer class="foot">KrashYab · طراحی تاریک، مناسب موبایل</footer>
+</main><script>
+function openPanel(id){['send','register','login','owner'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'})}
+function home(){['send','register','login','owner'].forEach(x=>document.getElementById(x).classList.add('hidden'));window.scrollTo({top:0,behavior:'smooth'})}
+</script></body></html>
